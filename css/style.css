@@ -1,0 +1,249 @@
+*{
+   box-sizing: border-box;
+   font-family: tahoma; 
+   background-color: bisque;
+   margin: 0%;
+   padding: 0%;
+
+}
+img{
+    width: 100%;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+}
+.logo img{
+    width: 80%;
+    height: 80px;
+    margin: 0 auto;
+}
+.banner{
+    background: url(../assets/pipe.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding:150px;
+    border-radius: 10px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    
+}
+.banner h1{
+    font-size: xxx xx-large;
+    color: aliceblue;
+    text-align: center;
+    font-family: tahoma;
+    background: transparent;
+}
+.banner h5{
+    font-size: larger;
+    color: aliceblue;
+    text-align: center;
+    font-family: tahoma;
+    background: transparent;
+}
+.feature{
+    display: flex;
+    justify-content: space-between;
+    margin: 0px auto;
+    border-radius: 10px;
+    padding: 10px 0px 10px 20px;
+    width: 50%;
+    
+}
+.join button{
+  text-align: center; 
+  justify-content: space-between; 
+}
+.feedback{
+    width: 60%;
+    margin: 20px auto 50px;
+}
+.feedback input, button{
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 10px;
+    text-align: left;
+    border: 1px solid grey;
+}
+.feedback button{
+    cursor: pointer;
+    background-color: grey;
+    color: white;
+}
+.feedback h4, h5{
+    font-size: x-large;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 5px;
+}
+.feedback p{
+    font-size: medium;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 5px;
+}
+.view h4{
+text-align: center;
+font-size: x-large;
+}
+.about{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    margin-top: 20px;
+    flex: wrap;
+    gap: 20px;
+    
+}
+.about img{
+    width: 80%;
+    height: 450px;
+}
+.point h4, p{
+     line-height: 30px;
+     padding: 20px 100px;
+}
+.buttonj{
+    width: 12%;
+    margin: 0 auto;
+    border-radius: 40px;
+    background-color:grey;
+    text-align: center;
+    cursor: pointer;
+    color: white;
+}
+.pin{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+.pin p{
+    text-align: center;
+    font-size: medium;
+    padding: 20px 100px;
+    line-height: 30px;
+}
+.story img{
+    width: 100%;
+    height: 550px;
+}
+.levels{
+    text-align: center;
+    font-size: medium;
+}
+.levels h3{
+    padding-left: 40px;
+    
+}
+.whatif{
+   display: flex;
+   flex: wrap;
+   justify-content: space-between;
+   width: 100%;
+   gap: 10px;
+   margin-top: 20px;
+   border-radius: 10px;
+
+}
+.if h4{
+    text-align: center;
+}
+.if p{
+    margin-bottom: 15px;
+    text-align: center;
+    padding: 10px;
+}
+.sky{
+    justify-content: space-between;
+}
+.nav{
+    margin-top: 15px;
+    padding: 40px; 
+    border-radius: 10px;
+}
+.nav a{
+    text-decoration: none;
+    padding: 6px 6px 6px 6px;
+    border: 1px solid grey;
+    border-radius: 20px;
+    gap: 20px;
+    background-color: gray;
+    color: white;
+}
+.clock, .program, .pearl, .sunrise, .cycling, .coverpage{
+      display: flex;
+    justify-content: center;
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    flex-wrap: nowrap;
+    gap: 20px; 
+    padding: 10px;
+}
+.locs, .lol, .pol, .sun, .cycle, .cover img{
+    width: 300px;
+    height: 250px;
+}
+.follow{
+    text-align: center;
+}
+h1{
+    
+}
+@media(max-width:400px){
+nav a{
+    display: inline-block;
+    justify-content: center;
+ margin-top: 2px;
+    padding: 10px; 
+    border-radius: 10px;
+}
+.banner{
+    background: url(../assets/pipe.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding:150px;
+    border-radius: 10px;
+   
+    margin: 5px auto;
+}
+.feature{
+    display: inline-block;
+    justify-content: space-between;
+    margin: 0px auto;
+    border-radius: 10px;
+    padding: 10px 10px 10px 20px;
+    width: 80%;
+    
+}
+.buttonj{
+    width: 30%;
+    margin: 0 auto;
+    border-radius: 40px;
+    background-color:grey;
+    text-align: center;
+    cursor: pointer;
+    color: white;
+}
+.whatif{
+   display: inline-block;
+   flex: wrap;
+   justify-content: space-between;
+   width: 100%;
+   gap: 5px;
+   margin-top: 10px;
+   border-radius: 10px;
+margin: 0 auto;
+}
+.about{
+    display: block;
+    justify-content: space-between;
+    text-align: center;
+    margin-top: 20px;
+    flex: wrap;
+    gap: 20px;
+    
+}
+}
